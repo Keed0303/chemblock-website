@@ -42,7 +42,7 @@ export default function Home() {
           </p>
         </div>
         <div className="hero-art">
-          <Phone src="play" alt="The wooden tray with atom blocks and three shapes to place" className="tilt" />
+          <Phone src="play" alt="The wooden tray with atom blocks and three shapes to place" className="tilt" eager />
           <span className="near" data-speed="0.18" aria-hidden="true"><Block atom="h" size={128} /></span>
         </div>
       </section>
